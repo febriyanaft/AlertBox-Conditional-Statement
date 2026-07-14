@@ -1,4 +1,4 @@
-## 📱 AlertBox - Conditional Statement
+## AlertBox - Conditional Statement
 
 **Tugas P6 Mobile Programming "Matematika"**
 
@@ -6,7 +6,7 @@ Repository ini berisi source code project mobile programming yang menerapkan kon
 
 ---
 
-### 👩‍🎓 Identitas Mahasiswa
+### Identitas Mahasiswa
 
 * **Nama** : Febriyana Triwijayanti
 * **NIM** : 2412501591
@@ -15,14 +15,14 @@ Repository ini berisi source code project mobile programming yang menerapkan kon
 
 ---
 
-### 📚 Mata Kuliah
+### Mata Kuliah
 
 * **Mata Kuliah** : Mobile Programming
 * **Dosen Pengampu** : Dolly Virgian Shaka Yudha Sakti, S.Kom., M.Kom.
 
 ---
 
-### 🧠 Deskripsi Project
+### Deskripsi Project
 
 Aplikasi ini dibuat untuk memenuhi tugas praktikum Mobile Programming dengan tema **Matematika**, yang mengimplementasikan:
 
